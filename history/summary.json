@@ -44,22 +44,22 @@
     "url": "https://www.betacinemas.vn",
     "icon": "https://icons.duckduckgo.com/ip3/www.betacinemas.vn.ico",
     "slug": "beta-cinemas",
-    "status": "down",
-    "uptime": "99.51%",
-    "uptimeDay": "84.05%",
-    "uptimeWeek": "94.20%",
-    "uptimeMonth": "98.66%",
-    "uptimeYear": "99.51%",
-    "time": 221,
-    "timeDay": 378,
-    "timeWeek": 460,
-    "timeMonth": 284,
-    "timeYear": 221,
+    "status": "up",
+    "uptime": "99.35%",
+    "uptimeDay": "80.61%",
+    "uptimeWeek": "92.08%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "99.35%",
+    "time": 222,
+    "timeDay": 366,
+    "timeWeek": 448,
+    "timeMonth": 286,
+    "timeYear": 222,
     "dailyMinutesDown": {
       "2026-09-27": 42,
       "2026-12-24": 232,
       "2026-12-23": 354,
-      "2026-12-25": 0
+      "2026-12-25": 214
     }
   }
 ]
