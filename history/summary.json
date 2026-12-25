@@ -24,19 +24,20 @@
     "url": "https://www.galaxycine.vn",
     "icon": "https://icons.duckduckgo.com/ip3/www.galaxycine.vn.ico",
     "slug": "galaxy-cinema",
-    "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.97%",
-    "time": 356,
-    "timeDay": 1268,
-    "timeWeek": 711,
-    "timeMonth": 426,
-    "timeYear": 356,
+    "status": "up",
+    "uptime": "99.96%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.96%",
+    "time": 363,
+    "timeDay": 1199,
+    "timeWeek": 742,
+    "timeMonth": 444,
+    "timeYear": 363,
     "dailyMinutesDown": {
-      "2026-09-27": 43
+      "2026-09-27": 43,
+      "2026-12-25": 4
     }
   },
   {
