@@ -25,19 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.galaxycine.vn.ico",
     "slug": "galaxy-cinema",
     "status": "up",
-    "uptime": "99.96%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.96%",
+    "uptime": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.97%",
     "time": 368,
     "timeDay": 1114,
     "timeWeek": 778,
     "timeMonth": 459,
     "timeYear": 368,
     "dailyMinutesDown": {
-      "2026-09-27": 43,
-      "2026-12-25": 4
+      "2026-09-27": 43
     }
   },
   {
@@ -45,11 +44,11 @@
     "url": "https://www.betacinemas.vn",
     "icon": "https://icons.duckduckgo.com/ip3/www.betacinemas.vn.ico",
     "slug": "beta-cinemas",
-    "status": "up",
+    "status": "down",
     "uptime": "99.51%",
-    "uptimeDay": "84.06%",
+    "uptimeDay": "84.05%",
     "uptimeWeek": "94.20%",
-    "uptimeMonth": "98.67%",
+    "uptimeMonth": "98.66%",
     "uptimeYear": "99.51%",
     "time": 221,
     "timeDay": 378,
@@ -59,7 +58,8 @@
     "dailyMinutesDown": {
       "2026-09-27": 42,
       "2026-12-24": 232,
-      "2026-12-23": 354
+      "2026-12-23": 354,
+      "2026-12-25": 0
     }
   }
 ]
