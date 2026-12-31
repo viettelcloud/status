@@ -13,7 +13,7 @@
     "time": 18,
     "timeDay": 2,
     "timeWeek": 6,
-    "timeMonth": 13,
+    "timeMonth": 14,
     "timeYear": 18,
     "dailyMinutesDown": {
       "2026-09-27": 239
@@ -33,7 +33,7 @@
     "time": 396,
     "timeDay": 604,
     "timeWeek": 925,
-    "timeMonth": 519,
+    "timeMonth": 526,
     "timeYear": 396,
     "dailyMinutesDown": {
       "2026-09-27": 43
@@ -44,22 +44,23 @@
     "url": "https://www.betacinemas.vn",
     "icon": "https://icons.duckduckgo.com/ip3/www.betacinemas.vn.ico",
     "slug": "beta-cinemas",
-    "status": "up",
+    "status": "down",
     "uptime": "99.38%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.08%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "95.60%",
     "uptimeMonth": "98.18%",
     "uptimeYear": "99.38%",
     "time": 224,
     "timeDay": 253,
-    "timeWeek": 427,
-    "timeMonth": 299,
+    "timeWeek": 291,
+    "timeMonth": 297,
     "timeYear": 224,
     "dailyMinutesDown": {
       "2026-09-27": 42,
       "2026-12-24": 232,
       "2026-12-23": 354,
-      "2026-12-25": 214
+      "2026-12-25": 214,
+      "2026-12-31": 0
     }
   }
 ]
