@@ -13,7 +13,7 @@
     "time": 18,
     "timeDay": 22,
     "timeWeek": 9,
-    "timeMonth": 13,
+    "timeMonth": 14,
     "timeYear": 18,
     "dailyMinutesDown": {
       "2026-09-27": 239
@@ -24,7 +24,7 @@
     "url": "https://www.galaxycine.vn",
     "icon": "https://icons.duckduckgo.com/ip3/www.galaxycine.vn.ico",
     "slug": "galaxy-cinema",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -33,7 +33,7 @@
     "time": 399,
     "timeDay": 624,
     "timeWeek": 740,
-    "timeMonth": 523,
+    "timeMonth": 531,
     "timeYear": 399,
     "dailyMinutesDown": {
       "2026-09-27": 43
@@ -53,7 +53,7 @@
     "time": 226,
     "timeDay": 222,
     "timeWeek": 275,
-    "timeMonth": 296,
+    "timeMonth": 297,
     "timeYear": 226,
     "dailyMinutesDown": {
       "2026-09-27": 42,
